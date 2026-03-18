@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>ÉÅÉÇÉAÉvÉä</title>
+</head>
+<body>
+  <h1>ÉÅÉÇí†</h1>
+  <textarea id="memo" rows="10" cols="30"></textarea><br><br>
+  <button onclick="saveMemo()">ï€ë∂</button>
+
+  <script>
+    function saveMemo() {
+      const text = document.getElementById("memo").value;
+      localStorage.setItem("memo", text);
+      alert("ï€ë∂ÇµÇ‹ÇµÇΩ");
+    }
+
+    window.onload = function () {
+      const saved = localStorage.getItem("memo");
+      if (saved) {
+        document.getElementById("memo").value = saved;
+      }
+    };
+  </script>
+</body>
+</html>
